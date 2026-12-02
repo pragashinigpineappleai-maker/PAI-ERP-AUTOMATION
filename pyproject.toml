@@ -1,0 +1,19 @@
+[project]
+name = "automation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "govindarajpragashini367-eng", email = "govindarajpragashini367@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dashboard>=0.0.6",
+]
+
+[project.scripts]
+automation = "automation:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
