@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="76cd65c5-1676-4239-b122-a3d6c2ce78d6" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0455205310112698" />
+      <entry key="MS500" value="2.520746674981706" />
+      <entry key="S2" value="5.362712333880966" />
+      <entry key="S5" value="6.7394628945071124" />
+      <entry key="S10" value="7.328151735120831" />
+      <entry key="S30" value="7.766009435837462" />
+      <entry key="S60" value="7.904227947559425" />
+      <entry key="M2" value="8.861930670888082" />
+      <entry key="M5" value="16.727617068895857" />
+      <entry key="M10" value="27.159822282781136" />
+      <entry key="M15" value="33.21018340612667" />
+      <entry key="M30" value="42.19470640629731" />
+      <entry key="H1" value="53.26142605953247" />
+      <entry key="H2" value="72.37148696324395" />
+      <entry key="H4" value="97.32458794747171" />
+      <entry key="D1" value="259.478092296216" />
+      <entry key="W1" value="402.97283623466626" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="4.4420532464856774E-296" />
+      <entry key="S30" value="5.581424355822775E-99" />
+      <entry key="S60" value="1.0555775058195866E-49" />
+      <entry key="M2" value="4.593678045935249E-25" />
+      <entry key="M5" value="2.7890781912135803E-10" />
+      <entry key="M10" value="2.3701109469525352E-5" />
+      <entry key="M15" value="0.0010710248915755337" />
+      <entry key="M30" value="0.060198701540798906" />
+      <entry key="H1" value="0.6170207889918768" />
+      <entry key="H2" value="2.2564378126118743" />
+      <entry key="H4" value="4.555163341408903" />
+      <entry key="D1" value="13.329113373759604" />
+      <entry key="W1" value="19.535063907455957" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9295255783638428" />
+      <entry key="MS500" value="2.459820852797897" />
+      <entry key="S2" value="5.313714389944668" />
+      <entry key="S5" value="6.710941808742028" />
+      <entry key="S10" value="7.311823960159556" />
+      <entry key="S30" value="7.760036848285902" />
+      <entry key="S60" value="7.901140109520227" />
+      <entry key="M2" value="8.859669907088564" />
+      <entry key="M5" value="16.72409563636582" />
+      <entry key="M10" value="27.156380355884544" />
+      <entry key="M15" value="33.20831251091821" />
+      <entry key="M30" value="42.25289743535246" />
+      <entry key="H1" value="53.876782169056625" />
+      <entry key="H2" value="74.62632358661955" />
+      <entry key="H4" value="101.87842186183511" />
+      <entry key="D1" value="272.8064596656418" />
+      <entry key="W1" value="422.50773183611653" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M3RqbYbjmf4x8YPOl0O1GalZ5b" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests in test_leave.py.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/ASUS/Desktop/Automation/tests",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ASUS\Desktop\Automation\tests" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="76cd65c5-1676-4239-b122-a3d6c2ce78d6" name="Changes" comment="" />
+      <created>1794577459632</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794577459632</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
